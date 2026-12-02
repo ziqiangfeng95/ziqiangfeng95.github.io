@@ -122,6 +122,7 @@ The homework below is all taken from the lecture notes.
 - Nov 24: Exercise 5.2: 4/6/8/12/14. Exercise 5.3: 4/5/10/15/18.
 - Nov 26: Exercise 5.3: 1/9/16. Exercise 5.4: 4/7/8/10/19. Exercise 5.5: 1/2.
 - Dec 1: Exercise 6.1: 4/8/13/14/S6. Exercise 6.2: 1/3/4/5/7.
+- Dec 3: Exercise 6.2: 10/14/19. Exercise 6.3: 1/2/5/8/10/16/18.
 
 ### Things to keep in mind
 
