@@ -128,6 +128,7 @@ The homework below is all taken from the lecture notes.
 - Dec 15: Exercise 6.6: 2/3/4/6/7/9/12/13.
 - Dec 17: Exercise 6.6: 10/14/16/18/19/20/S5/S9.
 - Dec 22: Exercise 6.7: 3/6/9/10/11/14/15/19. (No submit)
+- Dec 24: Exercise 6.8: 1/2/4/5/9/14/15/18. (No submit)
 
 ### Things to keep in mind
 
