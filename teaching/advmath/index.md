@@ -130,7 +130,13 @@ The homework below is all taken from the lecture notes.
 - Dec 22: Exercise 6.7: 3/6/9/10/11/14/15/19. (No submit)
 - Dec 24: Exercise 6.8: 1/2/4/5/9/14/15/18. (No submit)
 
-### Things to keep in mind
+   <a href="{{ '/assets/pdfs/advmath/HW-after-final.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener noreferrer">
+  #### Take-Home Assignment After the Final Exam
+</a>
+
+### Things to keep in mind 
 
 - **Be an independent learner.** Independent learning is an important part of university education. Take responsibility for your own learning and do not rely solely on what is covered in class.
 - **Read the textbook.** The textbook is an essential course resource. You are responsible for assigned readings and materials, whether or not they are discussed in class.
