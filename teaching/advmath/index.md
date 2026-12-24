@@ -130,7 +130,7 @@ The homework below is all taken from the lecture notes.
 - Dec 22: Exercise 6.7: 3/6/9/10/11/14/15/19. (No submit)
 - Dec 24: Exercise 6.8: 1/2/4/5/9/14/15/18. (No submit)
 
-  #### <a href="{{ '/assets/pdfs/advmath/HW-after-final.pdf' | relative_url }}"
+   <a href="{{ '/assets/pdfs/advmath/HW-after-final.pdf' | relative_url }}"
    target="_blank"
    rel="noopener noreferrer">
   Take-Home Assignment After the Final Exam
