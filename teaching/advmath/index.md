@@ -133,7 +133,7 @@ The homework below is all taken from the lecture notes.
    <a href="{{ '/assets/pdfs/advmath/HW-after-final.pdf' | relative_url }}"
    target="_blank"
    rel="noopener noreferrer">
-  Take-Home Assignment After the Final Exam
+  **Take-Home Assignment After the Final Exam**
 </a>
 
 ### Things to keep in mind 
