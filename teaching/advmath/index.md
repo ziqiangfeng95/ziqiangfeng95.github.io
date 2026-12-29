@@ -53,7 +53,11 @@ Mid-term Exam: 10：10am-12：10pm Thursday, 5 November, 2026  <a href="{{ '/ass
   期中考场安排
 </a>
 
-Final Exam: 8:30am-10:30am Thursday, 31 December, 2026
+Final Exam: 8:30am-10:30am Thursday, 31 December, 2026 <a href="{{ '/assets/pdfs/advmath/期末考场安排.xlsx' | relative_url }}"
+   target="_blank"
+   rel="noopener noreferrer">
+  期末考场安排
+</a>
 
 Total grade = homework $\times$20% + mid-term exam $\times$30% + final exam $\times$50%
 
